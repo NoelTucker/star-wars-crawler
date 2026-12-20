@@ -105,7 +105,7 @@ body{
 
 /* Text crawl */
 .container:last-of-type{
-	transform: perspective(58em) rotateX(66deg);
+	transform: perspective(58rem) rotateX(66deg);
 }
 
 #text-crawl{
