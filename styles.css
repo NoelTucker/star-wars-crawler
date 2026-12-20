@@ -1,4 +1,9 @@
 @font-face{
+	font-family: 'Franklin Gothic';
+	src: url('Franklin Gothic Book.otf');
+}
+
+@font-face{
 	font-family: 'Trade Gothic';
 	src: url('Trade Gothic Bold No. 2.otf');
 }
