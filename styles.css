@@ -4,20 +4,20 @@
 }
 
 @font-face{
-	font-family: 'News Gothic';
-	src: url('News Gothic Demi.otf');
+	font-family: 'Trade Gothic';
+	src: url('Trade Gothic Bold No. 2.otf');
 }
 
 @font-face{
-	font-family: 'News Flash';
-	src: url('News Flash Extra Condensed.otf');
+	font-family: 'Univers';
+	src: url('Univers 39 Thin Ultra Condensed.otf');
 }
 
 body{
 	margin: 0;
 	overflow: hidden;
 	background: url('star-field.jpg') center / cover no-repeat fixed #000000;
-	font-family: 'News Gothic', sans-serif;
+	font-family: 'Trade Gothic', sans-serif;
 	pointer-events: none;
 	user-select: none;
 }
@@ -73,7 +73,7 @@ a:active{
 	color: #1caeed;
 	background: none;
 	border: none;
-	font-family: 'News Flash', sans-serif;
+	font-family: 'Univers', sans-serif;
 	font-size: 8em;
 	text-transform: uppercase;
 	cursor: pointer;
@@ -134,7 +134,7 @@ a:active{
 
 h1{
 	margin-bottom: 1em;
-	font-family: 'News Flash', sans-serif;
+	font-family: 'Univers', sans-serif;
 	font-size: 1.1em;
 	font-weight: 100;
 	text-align: center;
