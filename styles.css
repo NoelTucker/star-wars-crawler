@@ -69,11 +69,11 @@ body{
 	cursor: pointer;
 }
 
-#start:hover{
+#play:hover{
 	filter: blur(0.03vw) brightness(120%);
 }
 
-#start:active{
+#play:active{
 	filter: blur(0.03vw) brightness(80%);
 }
 
