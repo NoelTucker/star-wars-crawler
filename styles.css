@@ -58,14 +58,17 @@ body{
 #play{
 	align-self: center;
 	margin: 1vw;
-	padding: 1vw 2vw;
+	padding: 1vw;
 	color: #1caeed;
 	background: none;
 	border: 0.2vw solid #1caeed;
 	border-radius: 1vw;
 	font-family: 'Univers', sans-serif;
 	font-size: 6vw;
+	font-weight: bold;
 	text-transform: uppercase;
+	letter-spacing: 1vw;
+	text-indent: 1vw;
 	cursor: pointer;
 }
 
@@ -123,10 +126,11 @@ body{
 h1{
 	margin: 0;
 	font-family: 'Univers', sans-serif;
-	font-size: 7.5vw;
+	font-size: 7.3vw;
 	text-align: center;
 	text-transform: uppercase;
-	letter-spacing: 0.5vw;
+	letter-spacing: 0.4vw;
+	text-indent: 0.4vw;
 }
 
 p{
