@@ -39,8 +39,8 @@ body{
 	justify-content: center;
 }
 
-.blur{
-	filter: blur(0.03vw);
+.bloom{
+	filter: drop-shadow(0 0 0.3vw) blur(0.03vw);
 }
 
 .nowrap{
@@ -104,7 +104,7 @@ body{
 
 /* Text crawl */
 .container:last-of-type{
-	transform: perspective(60em) rotateX(70deg);
+	transform: perspective(58em) rotateX(66deg);
 }
 
 #text-crawl{
@@ -112,7 +112,7 @@ body{
 	width: 14.72em;
 	align-self: end;
 	color: #ebaf0b;
-	font-size: 3.7vw;
+	font-size: 3.8vw;
 	mask-size: 100% 400%;
 	mask-image: linear-gradient(transparent 25%, #000000 75%);
 	animation: 89s linear 4s paused text-crawl;
@@ -183,7 +183,7 @@ p{
 	0%{
 		opacity: 1;
 		mask-position: bottom;
-		transform: translate(0, 136%);
+		transform: translate(0, 134%);
 	}
 	85%{
 		opacity: 1;
@@ -192,6 +192,6 @@ p{
 	100%{
 		opacity: 1;
 		mask-position: top;
-		transform: translate(0, -25%);
+		transform: translate(0, -32%);
 	}
 }
