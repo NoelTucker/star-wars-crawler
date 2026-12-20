@@ -1,12 +1,8 @@
-const start = document.querySelector('#start');
-const links = document.querySelectorAll('a');
+const play = document.querySelector('#play');
 const audio = document.querySelector('audio');
 
-start.addEventListener('click', () => {
-	start.setAttribute('hidden', '');
-	for (link of links){
-		link.setAttribute('hidden', '');
-	}
+play.addEventListener('click', () => {
+	play.setAttribute('hidden', '');
 	document.body.classList.add('active');
 	audio.play();
 	setTimeout(() => {
