@@ -40,7 +40,7 @@ body{
 }
 
 .bloom{
-	filter: drop-shadow(0 0 0.03vw) blur(0.03vw);
+	filter: drop-shadow(0 0 0.08vw) blur(0.03vw);
 }
 
 .nowrap{
@@ -73,11 +73,11 @@ body{
 }
 
 #play:hover{
-	filter: drop-shadow(0 0 0.03vw) blur(0.03vw) brightness(120%);
+	filter: drop-shadow(0 0 0.26vw) blur(0.03vw) brightness(120%);
 }
 
 #play:active{
-	filter: drop-shadow(0 0 0.03vw) blur(0.03vw) brightness(80%);
+	filter: drop-shadow(0 0 0.26vw) blur(0.03vw) brightness(80%);
 }
 
 /* A long time ago . . . */
@@ -116,7 +116,7 @@ body{
 	font-size: 3.8vw;
 	mask-size: 100% 400%;
 	mask-image: linear-gradient(transparent 25%, #000000 75%);
-	animation: 89s linear 4s paused text-crawl;
+	animation: 87s linear 4s paused text-crawl;
 }
 
 #episode{
@@ -184,7 +184,7 @@ p{
 	0%{
 		opacity: 1;
 		mask-position: bottom;
-		transform: translate(0, 134%);
+		transform: translate(0, 136%);
 	}
 	85%{
 		opacity: 1;
@@ -193,6 +193,6 @@ p{
 	100%{
 		opacity: 1;
 		mask-position: top;
-		transform: translate(0, -32%);
+		transform: translate(0, -38%);
 	}
 }
