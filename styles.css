@@ -22,22 +22,6 @@ body{
 	user-select: none;
 }
 
-a{
-	margin: 0.5em;
-	color: #1caeed;
-	font-size: 2em;
-	text-decoration: none;
-	filter: blur(0.008em);
-}
-
-a:hover{
-	filter: blur(0.008em) brightness(120%);
-}
-
-a:active{
-	filter: blur(0.008em) brightness(80%);
-}
-
 .active{
 	.container:first-of-type,
 	#intro,
@@ -55,103 +39,102 @@ a:active{
 	justify-content: center;
 }
 
+.blur{
+	filter: blur(0.03vw);
+}
+
 .nowrap{
 	white-space: nowrap;
 }
 
 /* Start screen */
 .container:first-of-type{
-	flex-direction: column;
-	align-items: center;
 	background-color: #000000;
 	pointer-events: auto;
 	user-select: auto;
 	animation: 87s linear 9s paused background;
 }
 
-#start{
+#play{
+	align-self: center;
+	margin: 1vw;
+	padding: 1vw 2vw;
 	color: #1caeed;
 	background: none;
-	border: none;
+	border: 0.2vw solid #1caeed;
+	border-radius: 1vw;
 	font-family: 'Univers', sans-serif;
-	font-size: 8em;
+	font-size: 6vw;
 	text-transform: uppercase;
 	cursor: pointer;
-	filter: blur(0.004em);
 }
 
 #start:hover{
-	filter: blur(0.004em) brightness(120%);
+	filter: blur(0.03vw) brightness(120%);
 }
 
 #start:active{
-	filter: blur(0.004em) brightness(80%);
+	filter: blur(0.03vw) brightness(80%);
 }
 
 /* A long time ago . . . */
 #intro{
 	opacity: 0;
-	width: 13.3em;
+	width: 63vw;
 	align-self: center;
 	color: #1caeed;
 	font-family: 'Franklin Gothic', sans-serif;
-	font-size: 5.7em;
+	font-size: 4.7vw;
 	text-align: justify;
-	letter-spacing: -0.02em;
-	line-height: 1.3em;
-	filter: blur(0.008em);
+	letter-spacing: -0.09vw;
+	line-height: 6.2vw;
 	animation: 6s linear 1s paused intro;
 }
 
 /* Star Wars logo */
 #logo{
 	opacity: 0;
+	height: 120%;
 	align-self: center;
 	animation: 15s cubic-bezier(0, 0, 0, 1) 9s paused logo;
 }
 
 /* Text crawl */
 .container:last-of-type{
-	transform: perspective(48em) rotateX(63deg);
+	transform: perspective(40vw) rotateX(63deg);
 }
 
 #text-crawl{
 	opacity: 0;
-	width: 13em;
+	width: 43vw;
 	align-self: end;
 	color: #ebaf0b;
-	font-size: 4em;
+	font-size: 3vw;
 	mask-size: 100% 400%;
 	mask-image: linear-gradient(transparent 25%, #000000 75%);
 	animation: 89s linear 4s paused text-crawl;
 }
 
 #episode{
-	margin-bottom: 1em;
+	margin: 2.5vw 0;
 	text-align: center;
-	filter: blur(0.008em);
 }
 
 h1{
-	margin-bottom: 1em;
+	margin: 0;
 	font-family: 'Univers', sans-serif;
-	font-size: 1.1em;
-	font-weight: 100;
+	font-size: 7.5vw;
 	text-align: center;
 	text-transform: uppercase;
-	-webkit-text-stroke-width: 0.02em;
-	letter-spacing: 0.03em;
-	transform: scale(2);
-	filter: blur(0.004em);
+	letter-spacing: 0.5vw;
 }
 
 p{
-	margin-bottom: 1.5em;
+	margin: 2.5vw 0;
 	text-align: justify;
 	text-justify: inter-character;
-	word-spacing: 0.14em;
-	line-height: 1.2em;
-	filter: blur(0.008em);
+	word-spacing: 0.5vw;
+	line-height: 3.6vw;
 }
 
 /* Keyframes */
@@ -182,7 +165,6 @@ p{
 @keyframes logo{
 	0%{
 		opacity: 1;
-		transform: scale(4);
 	}
 	80%{
 		opacity: 1;
