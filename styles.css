@@ -119,12 +119,11 @@ body{
 }
 
 #episode{
-	margin: 2.5vw 0;
 	text-align: center;
 }
 
 h1{
-	margin: 0;
+	margin: 2.5vw 0;
 	font-family: 'Univers', sans-serif;
 	font-size: 7.3vw;
 	text-align: center;
@@ -134,10 +133,11 @@ h1{
 }
 
 p{
-	margin: 2.5vw 0;
+	margin-bottom: 4.3vw;
 	text-align: justify;
 	text-justify: inter-character;
-	word-spacing: 0.5vw;
+	word-spacing: 0.7vw;
+	letter-spacing: -0.03vw;
 	line-height: 3.6vw;
 }
 
