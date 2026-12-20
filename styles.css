@@ -105,7 +105,7 @@ body{
 
 /* Text crawl */
 .container:last-of-type{
-	transform: perspective(58rem) rotateX(66deg);
+	transform: perspective(66em) rotateX(66deg);
 }
 
 #text-crawl{
@@ -113,7 +113,7 @@ body{
 	width: 14.72em;
 	align-self: end;
 	color: #ebaf0b;
-	font-size: 3.8vw;
+	font-size: 3.7vw;
 	mask-size: 100% 400%;
 	mask-image: linear-gradient(transparent 25%, #000000 75%);
 	animation: 87s linear 4s paused text-crawl;
