@@ -73,11 +73,11 @@ body{
 }
 
 #play:hover{
-	filter: blur(0.03vw) brightness(120%);
+	filter: drop-shadow(0 0 0.3vw) blur(0.03vw) brightness(120%);
 }
 
 #play:active{
-	filter: blur(0.03vw) brightness(80%);
+	filter: drop-shadow(0 0 0.3vw) blur(0.03vw) brightness(80%);
 }
 
 /* A long time ago . . . */
