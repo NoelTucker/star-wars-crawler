@@ -1,10 +1,6 @@
-const play = document.querySelector('#play');
-const audio = document.querySelector('audio');
-
-play.addEventListener('click', () => {
-	play.setAttribute('hidden', '');
+document.querySelector('#play').addEventListener('click', () => {
 	document.body.classList.add('active');
-	audio.play();
+	document.querySelector('audio').play();
 	setTimeout(() => {
 		location.reload();
 	}, 95000);
