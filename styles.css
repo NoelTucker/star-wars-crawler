@@ -33,8 +33,12 @@ body {
 	user-select: none;
 }
 
-.active .container {
-	animation-play-state: running;
+.active {
+	.container:has(> #intro),
+	.container:has(> #logo),
+	.container:has(> #text-crawl) {
+		animation-play-state: running;
+	}
 }
 
 #screen {
@@ -101,7 +105,9 @@ body {
 
 /* A long time ago . . . */
 .container:has(> #intro) {
-	animation: 6s linear 1s paused intro;
+	animation:
+		6s linear 1s paused intro-text,
+		6s steps(1, end) 1s paused intro-background;
 	background-color: #000000;
 }
 
@@ -170,7 +176,7 @@ p {
 }
 
 /* Keyframes */
-@keyframes intro {
+@keyframes intro-text {
 	0% {
 		opacity: 0;
 	}
@@ -180,6 +186,12 @@ p {
 	90% {
 		opacity: 1;
 	}
+	100% {
+		opacity: 0;
+	}
+}
+
+@keyframes intro-background {
 	100% {
 		opacity: 0;
 	}
