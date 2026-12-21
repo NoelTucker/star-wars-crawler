@@ -29,7 +29,6 @@ body {
 	font-family: 'Trade Gothic', sans-serif;
 	height: 100vh;
 	margin: 0;
-	overflow: hidden;
 	pointer-events: none;
 	user-select: none;
 }
@@ -48,6 +47,7 @@ body {
 	background: url('star-field.jpg') center / cover no-repeat fixed #000000;
 	height: min(calc(125vw / 3), 100vh);
 	margin-inline: auto;
+	overflow: hidden;
 	position: relative;
 	width: min(100vw, 240vh);
 }
