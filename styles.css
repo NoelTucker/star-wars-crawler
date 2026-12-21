@@ -106,12 +106,12 @@ body {
 
 /* A long time ago . . . */
 .container:has(> #intro) {
+	animation: 6s linear 1s paused intro;
 	background-color: #000000;
 }
 
 #intro {
 	align-self: center;
-	animation: 6s linear 1s paused intro;
 	color: #1caeed;
 	filter: drop-shadow(0 0 0.02em) blur(0.008em);
 	font-family: 'Franklin Gothic', sans-serif;
@@ -125,21 +125,24 @@ body {
 }
 
 /* Star Wars logo */
+.container:has(> #logo) {
+	animation: 15s cubic-bezier(0, 0, 0, 1) 9s paused logo;
+}
+
 #logo {
 	align-self: center;
-	animation: 15s cubic-bezier(0, 0, 0, 1) 9s paused logo;
 	filter: blur(0.02em);
 	height: 13em;
 }
 
 /* Text crawl */
 .container:has(> #text-crawl) {
+	animation: 87s linear 4s paused text-crawl;
 	transform: perspective(14.86em) rotateX(66deg);
 }
 
 #text-crawl {
 	align-self: end;
-	animation: 87s linear 4s paused text-crawl;
 	color: #ebaf0b;
 	filter: drop-shadow(0 0 0.022em) blur(0.005em);
 	mask-image: linear-gradient(transparent 25%, #000000 75%);
