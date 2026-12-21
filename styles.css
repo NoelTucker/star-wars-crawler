@@ -22,7 +22,6 @@
 :root {
 	color: #ebaf0b;
 	color-scheme: dark;
-	font-size: min(3.7vw, 8.88vh);
 }
 
 body {
@@ -44,6 +43,7 @@ body {
 #viewport {
 	align-self: center;
 	background-color: #000000;
+	font-size: min(3.7vw, 8.88vh);
 	height: min(calc(125vw / 3), 100vh);
 	margin-inline: auto;
 	overflow: hidden;
@@ -51,6 +51,10 @@ body {
 	position: relative;
 	user-select: none;
 	width: min(100vw, 240vh);
+
+	:not(.active) > & {
+		display: none;
+	}
 }
 
 .screen {
@@ -66,8 +70,12 @@ body {
 }
 
 /* Start screen */
-.active .screen:has(> #play) {
-	display: none;
+.screen:has(> #play) {
+	font-size: 3.5em;
+
+	.active & {
+		display: none;
+	}
 }
 
 #play {
