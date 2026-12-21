@@ -100,7 +100,7 @@ body{
 #logo{
 	align-self: center;
 	animation: 15s cubic-bezier(0, 0, 0, 1) 9s paused logo;
-	color: #ebaf0b;
+	filter: blur(0.09vw);
 	height: 120%;
 	opacity: 0;
 }
