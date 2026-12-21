@@ -20,6 +20,7 @@
 }
 
 :root {
+	color: #ebaf0b;
 	color-scheme: dark;
 	font-size: min(3.7vw, 8.88vh);
 }
@@ -32,8 +33,8 @@ body {
 }
 
 .active {
-	.screen:has(> #intro),
 	#intro,
+	#background,
 	#logo,
 	#text-crawl {
 		animation-play-state: running;
@@ -42,7 +43,7 @@ body {
 
 #viewport {
 	align-self: center;
-	background: url('star-field.jpg') center / cover no-repeat fixed #000000;
+	background-color: #000000;
 	height: min(calc(125vw / 3), 100vh);
 	margin-inline: auto;
 	overflow: hidden;
@@ -65,11 +66,8 @@ body {
 }
 
 /* Start screen */
-.screen:has(> #play) {
-	background-color: #000000;
-	.active & {
-		display: none;
-	}
+.active .screen:has(> #play) {
+	display: none;
 }
 
 #play {
@@ -101,21 +99,19 @@ body {
 }
 
 /* A long time ago . . . */
-.screen:has(> #intro) {
-	animation: 7s step-end paused intro-background;
-	background-color: #000000;
-	opacity: 0;
-}
-
 #intro {
 	align-self: center;
-	animation: 6s linear 1s paused intro-text;
+	animation-delay: 1s;
+	animation-duration: 6s;
+	animation-name: intro;
+	animation-play-state: paused;
+	animation-timing-function: linear;
 	color: #1caeed;
 	filter: drop-shadow(0 0 0.02em) blur(0.008em);
 	font-family: 'Franklin Gothic', sans-serif;
 	font-size: 1.13em;
 	letter-spacing: -0.02em;
-	line-height: 1.32em;
+	line-height: 1.32;
 	opacity: 0;
 	padding-bottom: 0.3em;
 	text-align: justify;
@@ -123,10 +119,28 @@ body {
 	width: 13.4em;
 }
 
+/* Background */
+#background {
+	animation-delay: 9s;
+	animation-fill-mode: forwards;
+	animation-name: background;
+	animation-play-state: paused;
+	background-attachment: fixed;
+	background-image: url('star-field.jpg');
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	opacity: 0;
+}
+
 /* Star Wars logo */
 #logo {
 	align-self: center;
-	animation: 15s cubic-bezier(0, 0, 0, 1) 9s paused logo;
+	animation-delay: 9s;
+	animation-duration: 15s;
+	animation-name: logo;
+	animation-play-state: paused;
+	animation-timing-function: cubic-bezier(0, 0, 0, 1);
 	filter: blur(0.02em);
 	height: 13em;
 	opacity: 0;
@@ -139,8 +153,11 @@ body {
 
 #text-crawl {
 	align-self: end;
-	animation: 87s linear 4s paused text-crawl;
-	color: #ebaf0b;
+	animation-delay: 4s;
+	animation-duration: 87s;
+	animation-name: text-crawl;
+	animation-play-state: paused;
+	animation-timing-function: linear;
 	filter: drop-shadow(0 0 0.022em) blur(0.005em);
 	mask-image: linear-gradient(transparent 25%, #000000 75%);
 	mask-size: 100% 400%;
@@ -152,9 +169,10 @@ body {
 	text-align: center;
 }
 
-h1 {
+.header {
 	font-family: 'Univers', sans-serif;
 	font-size: 2.43em;
+	font-weight: bold;
 	letter-spacing: 0.05em;
 	margin-block: 0.34em;
 	text-align: center;
@@ -162,9 +180,9 @@ h1 {
 	text-transform: uppercase;
 }
 
-p {
+#text-crawl > p {
 	letter-spacing: -0.01em;
-	line-height: 1.2em;
+	line-height: 1.2;
 	margin-bottom: 1.43em;
 	text-align: justify;
 	text-justify: inter-character;
@@ -173,7 +191,7 @@ p {
 }
 
 /* Keyframes */
-@keyframes intro-text {
+@keyframes intro {
 	0% {
 		opacity: 0;
 	}
@@ -188,12 +206,12 @@ p {
 	}
 }
 
-@keyframes intro-background {
+@keyframes background {
 	0% {
-		opacity: 1;
+		opacity: 0;
 	}
 	100% {
-		opacity: 0;
+		opacity: 1;
 	}
 }
 
