@@ -13,6 +13,12 @@
 	src: url('Univers 39 Thin Ultra Condensed.otf');
 }
 
+*,
+::before,
+::after {
+	box-sizing: border-box;
+}
+
 :root {
 	color-scheme: dark;
 	font-size: min(3.7vw, 8.88vh);
