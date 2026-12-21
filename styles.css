@@ -40,7 +40,7 @@ body{
 }
 
 .bloom{
-	filter: drop-shadow(0 0 0.08vw) blur(0.03vw);
+	filter: drop-shadow(0 0 0.09vw) blur(0.03vw);
 }
 
 .nowrap{
@@ -73,11 +73,11 @@ body{
 }
 
 #play:hover{
-	filter: drop-shadow(0 0 0.26vw) blur(0.03vw) brightness(120%);
+	filter: drop-shadow(0 0 0.27vw) blur(0.03vw) brightness(120%);
 }
 
 #play:active{
-	filter: drop-shadow(0 0 0.26vw) blur(0.03vw) brightness(80%);
+	filter: drop-shadow(0 0 0.27vw) blur(0.03vw) brightness(80%);
 }
 
 /* A long time ago . . . */
