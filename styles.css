@@ -78,7 +78,7 @@ body {
 
 #play {
 	align-self: center;
-	background: none;
+	background-color: transparent;
 	border: 0.05em solid #1caeed;
 	border-radius: 0.25em;
 	color: #1caeed;
@@ -105,6 +105,10 @@ body {
 }
 
 /* A long time ago . . . */
+.container:has(> #intro) {
+	background-color: #000000;
+}
+
 #intro {
 	align-self: center;
 	animation: 6s linear 1s paused intro;
