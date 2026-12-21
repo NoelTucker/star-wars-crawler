@@ -1,23 +1,24 @@
-@font-face{
+@font-face {
 	font-family: 'Franklin Gothic';
 	src: url('Franklin Gothic Book.otf');
 }
 
-@font-face{
+@font-face {
 	font-family: 'Trade Gothic';
 	src: url('Trade Gothic Bold No. 2.otf');
 }
 
-@font-face{
+@font-face {
 	font-family: 'Univers';
 	src: url('Univers 39 Thin Ultra Condensed.otf');
 }
 
-:root{
+:root {
+	color-scheme: dark;
 	font-size: min(3.7vw, 8.88vh);
 }
 
-body{
+body {
 	background: url('star-field.jpg') center / cover no-repeat fixed #000000;
 	font-family: 'Trade Gothic', sans-serif;
 	height: min(calc(125vw / 3), 100vh);
@@ -28,16 +29,16 @@ body{
 	width: min(100vw, 240vh);
 }
 
-.active{
+.active {
 	.container:first-of-type,
 	#intro,
 	#logo,
-	#text-crawl{
+	#text-crawl {
 		animation-play-state: running;
 	}
 }
 
-.container{
+.container {
 	display: flex;
 	height: 100%;
 	justify-content: center;
@@ -45,19 +46,19 @@ body{
 	width: 100%;
 }
 
-.nowrap{
+.nowrap {
 	white-space: nowrap;
 }
 
 /* Start screen */
-.container:first-of-type{
+.container:first-of-type {
 	animation: 87s linear 9s paused background;
 	background-color: #000000;
 	pointer-events: auto;
 	user-select: auto;
 }
 
-#play{
+#play {
 	align-self: center;
 	background: none;
 	border: 0.05em solid #1caeed;
@@ -77,16 +78,16 @@ body{
 	transition-property: filter;
 }
 
-#play:hover{
+#play:hover {
 	filter: drop-shadow(0 0 0.03em) blur(0.004em) brightness(120%);
 }
 
-#play:active{
+#play:active {
 	filter: drop-shadow(0 0 0.03em) blur(0.004em) brightness(80%);
 }
 
 /* A long time ago . . . */
-#intro{
+#intro {
 	align-self: center;
 	animation: 6s linear 1s paused intro;
 	color: #1caeed;
@@ -103,7 +104,7 @@ body{
 }
 
 /* Star Wars logo */
-#logo{
+#logo {
 	align-self: center;
 	animation: 15s cubic-bezier(0, 0, 0, 1) 9s paused logo;
 	filter: blur(0.02em);
@@ -112,11 +113,11 @@ body{
 }
 
 /* Text crawl */
-.container:last-of-type{
+.container:last-of-type {
 	transform: perspective(14.86em) rotateX(66deg);
 }
 
-#text-crawl{
+#text-crawl {
 	align-self: end;
 	animation: 87s linear 4s paused text-crawl;
 	color: #ebaf0b;
@@ -127,11 +128,11 @@ body{
 	width: 14.72em;
 }
 
-#episode{
+#episode {
 	text-align: center;
 }
 
-h1{
+h1 {
 	font-family: 'Univers', sans-serif;
 	font-size: 2.43em;
 	letter-spacing: 0.05em;
@@ -141,7 +142,7 @@ h1{
 	text-transform: uppercase;
 }
 
-p{
+p {
 	letter-spacing: -0.01em;
 	line-height: 1.2em;
 	margin-bottom: 1.43em;
@@ -152,54 +153,54 @@ p{
 }
 
 /* Keyframes */
-@keyframes background{
-	0%{
+@keyframes background {
+	0% {
 		opacity: 0;
 	}
-	100%{
-		opacity: 0;
-	}
-}
-
-@keyframes intro{
-	0%{
-		opacity: 0;
-	}
-	20%{
-		opacity: 1;
-	}
-	90%{
-		opacity: 1;
-	}
-	100%{
+	100% {
 		opacity: 0;
 	}
 }
 
-@keyframes logo{
-	0%{
+@keyframes intro {
+	0% {
+		opacity: 0;
+	}
+	20% {
 		opacity: 1;
 	}
-	80%{
+	90% {
 		opacity: 1;
 	}
-	100%{
+	100% {
+		opacity: 0;
+	}
+}
+
+@keyframes logo {
+	0% {
+		opacity: 1;
+	}
+	80% {
+		opacity: 1;
+	}
+	100% {
 		opacity: 0;
 		transform: scale(0);
 	}
 }
 
-@keyframes text-crawl{
-	0%{
+@keyframes text-crawl {
+	0% {
 		mask-position: bottom;
 		opacity: 1;
 		transform: translate(0, 136%);
 	}
-	85%{
+	85% {
 		mask-position: bottom;
 		opacity: 1;
 	}
-	100%{
+	100% {
 		mask-position: top;
 		opacity: 1;
 		transform: translate(0, -38%);
