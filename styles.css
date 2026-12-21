@@ -13,6 +13,10 @@
 	src: url('Univers 39 Thin Ultra Condensed.otf');
 }
 
+:root{
+	font-size: 3.7vw;
+}
+
 body{
 	background: url('star-field.jpg') center / cover no-repeat fixed #000000;
 	font-family: 'Trade Gothic', sans-serif;
@@ -58,9 +62,9 @@ body{
 	border-radius: 0.25em;
 	color: #1caeed;
 	cursor: pointer;
-	filter: drop-shadow(0 0 0.09vw) blur(0.03vw);
+	filter: drop-shadow(0 0 0.01em) blur(0.004em);
 	font-family: 'Univers', sans-serif;
-	font-size: 8vw;
+	font-size: 2em;
 	font-weight: bold;
 	letter-spacing: 0.16em;
 	margin: 0.25em;
@@ -70,11 +74,11 @@ body{
 }
 
 #play:hover{
-	filter: drop-shadow(0 0 0.27vw) blur(0.03vw) brightness(120%);
+	filter: drop-shadow(0 0 0.03em) blur(0.004em) brightness(120%);
 }
 
 #play:active{
-	filter: drop-shadow(0 0 0.27vw) blur(0.03vw) brightness(80%);
+	filter: drop-shadow(0 0 0.03em) blur(0.004em) brightness(80%);
 }
 
 /* A long time ago . . . */
@@ -82,9 +86,9 @@ body{
 	align-self: center;
 	animation: 6s linear 1s paused intro;
 	color: #1caeed;
-	filter: drop-shadow(0 0 0.09vw) blur(0.03vw);
+	filter: drop-shadow(0 0 0.02em) blur(0.008em);
 	font-family: 'Franklin Gothic', sans-serif;
-	font-size: 4.2vw;
+	font-size: 1.13em;
 	letter-spacing: -0.02em;
 	line-height: 1.32em;
 	opacity: 0;
@@ -98,7 +102,7 @@ body{
 #logo{
 	align-self: center;
 	animation: 15s cubic-bezier(0, 0, 0, 1) 9s paused logo;
-	filter: blur(0.08vw);
+	filter: blur(0.08em);
 	height: 120%;
 	opacity: 0;
 }
@@ -112,8 +116,7 @@ body{
 	align-self: end;
 	animation: 87s linear 4s paused text-crawl;
 	color: #ebaf0b;
-	filter: drop-shadow(0 0 0.08vw) blur(0.02vw);
-	font-size: 3.7vw;
+	filter: drop-shadow(0 0 0.022em) blur(0.005em);
 	mask-image: linear-gradient(transparent 25%, #000000 75%);
 	mask-size: 100% 400%;
 	opacity: 0;
