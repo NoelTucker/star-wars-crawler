@@ -56,6 +56,7 @@ body {
 	display: flex;
 	height: 100%;
 	justify-content: center;
+	opacity: 0;
 	position: absolute;
 	width: 100%;
 }
@@ -67,6 +68,7 @@ body {
 /* Start screen */
 .container:has(> #play) {
 	background-color: #000000;
+	opacity: 1;
 	pointer-events: auto;
 	user-select: auto;
 	.active & {
@@ -112,7 +114,6 @@ body {
 	font-size: 1.13em;
 	letter-spacing: -0.02em;
 	line-height: 1.32em;
-	opacity: 0;
 	padding-bottom: 0.3em;
 	text-align: justify;
 	transform: translate(-0.01em, 0);
@@ -125,7 +126,6 @@ body {
 	animation: 15s cubic-bezier(0, 0, 0, 1) 9s paused logo;
 	filter: blur(0.02em);
 	height: 13em;
-	opacity: 0;
 }
 
 /* Text crawl */
@@ -140,7 +140,6 @@ body {
 	filter: drop-shadow(0 0 0.022em) blur(0.005em);
 	mask-image: linear-gradient(transparent 25%, #000000 75%);
 	mask-size: 100% 400%;
-	opacity: 0;
 	width: 14.72em;
 }
 
@@ -205,11 +204,9 @@ p {
 	}
 	85% {
 		mask-position: bottom;
-		opacity: 1;
 	}
 	100% {
 		mask-position: top;
-		opacity: 1;
 		transform: translate(0, -38%);
 	}
 }
