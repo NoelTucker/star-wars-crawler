@@ -104,7 +104,7 @@ body {
 
 /* A long time ago . . . */
 .container:has(> #intro) {
-	animation: 7s steps(1, end) 0 paused intro-background;
+	animation: 7s steps(1, end) paused intro-background;
 	background-color: #000000;
 	opacity: 0;
 }
@@ -222,6 +222,7 @@ p {
 	}
 	100% {
 		mask-position: top;
+		opacity: 1;
 		transform: translate(0, -38%);
 	}
 }
