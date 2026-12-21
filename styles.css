@@ -105,14 +105,13 @@ body {
 
 /* A long time ago . . . */
 .container:has(> #intro) {
-	animation:
-		6s linear 1s paused intro-text,
-		6s steps(1, end) 1s paused intro-background;
+	animation: 6s steps(1, end) 1s paused intro-background;
 	background-color: #000000;
 }
 
 #intro {
 	align-self: center;
+	animation: 6s linear 1s paused intro-text;
 	color: #1caeed;
 	filter: drop-shadow(0 0 0.02em) blur(0.008em);
 	font-family: 'Franklin Gothic', sans-serif;
