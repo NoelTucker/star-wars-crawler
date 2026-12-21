@@ -26,13 +26,13 @@
 
 body {
 	background: url('star-field.jpg') center / cover no-repeat fixed #000000;
+	display: flex;
 	font-family: 'Trade Gothic', sans-serif;
-	height: min(calc(125vw / 3), 100vh);
+	height: 100vh;
 	margin: 0;
 	overflow: hidden;
 	pointer-events: none;
 	user-select: none;
-	width: min(100vw, 240vh);
 }
 
 .active {
@@ -42,6 +42,13 @@ body {
 	#text-crawl {
 		animation-play-state: running;
 	}
+}
+
+#screen {
+	align-self: center;
+	height: min(calc(125vw / 3), 100vh);
+	margin-inline: auto;
+	width: min(100vw, 240vh);
 }
 
 .container {
@@ -142,7 +149,7 @@ h1 {
 	font-family: 'Univers', sans-serif;
 	font-size: 2.43em;
 	letter-spacing: 0.05em;
-	margin: 0.34em 0;
+	margin-block: 0.34em;
 	text-align: center;
 	text-indent: 0.05em;
 	text-transform: uppercase;
