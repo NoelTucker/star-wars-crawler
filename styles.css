@@ -29,12 +29,10 @@ body {
 	font-family: 'Trade Gothic', sans-serif;
 	margin: 0;
 	min-height: 100vh;
-	pointer-events: none;
-	user-select: none;
 }
 
 .active {
-	.container:has(> #intro),
+	.screen:has(> #intro),
 	#intro,
 	#logo,
 	#text-crawl {
@@ -42,17 +40,19 @@ body {
 	}
 }
 
-#screen {
+#viewport {
 	align-self: center;
 	background: url('star-field.jpg') center / cover no-repeat fixed #000000;
 	height: min(calc(125vw / 3), 100vh);
 	margin-inline: auto;
 	overflow: hidden;
+	pointer-events: none;
 	position: relative;
+	user-select: none;
 	width: min(100vw, 240vh);
 }
 
-.container {
+.screen {
 	display: flex;
 	height: 100%;
 	justify-content: center;
@@ -65,10 +65,8 @@ body {
 }
 
 /* Start screen */
-.container:has(> #play) {
+.screen:has(> #play) {
 	background-color: #000000;
-	pointer-events: auto;
-	user-select: auto;
 	.active & {
 		display: none;
 	}
@@ -103,8 +101,8 @@ body {
 }
 
 /* A long time ago . . . */
-.container:has(> #intro) {
-	animation: 7s steps(1, end) paused intro-background;
+.screen:has(> #intro) {
+	animation: 7s step-end paused intro-background;
 	background-color: #000000;
 	opacity: 0;
 }
@@ -118,6 +116,7 @@ body {
 	font-size: 1.13em;
 	letter-spacing: -0.02em;
 	line-height: 1.32em;
+	opacity: 0;
 	padding-bottom: 0.3em;
 	text-align: justify;
 	transform: translate(-0.01em, 0);
@@ -134,7 +133,7 @@ body {
 }
 
 /* Text crawl */
-.container:has(> #text-crawl) {
+.screen:has(> #text-crawl) {
 	transform: perspective(14.86em) rotateX(66deg);
 }
 
