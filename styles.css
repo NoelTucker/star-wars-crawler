@@ -35,8 +35,9 @@ body {
 
 .active {
 	.container:has(> #intro),
-	.container:has(> #logo),
-	.container:has(> #text-crawl) {
+	#intro,
+	#logo,
+	#text-crawl {
 		animation-play-state: running;
 	}
 }
@@ -55,7 +56,6 @@ body {
 	display: flex;
 	height: 100%;
 	justify-content: center;
-	opacity: 0;
 	position: absolute;
 	width: 100%;
 }
@@ -67,7 +67,6 @@ body {
 /* Start screen */
 .container:has(> #play) {
 	background-color: #000000;
-	opacity: 1;
 	pointer-events: auto;
 	user-select: auto;
 	.active & {
@@ -107,6 +106,7 @@ body {
 .container:has(> #intro) {
 	animation: 6s steps(1, end) 1s paused intro-background;
 	background-color: #000000;
+	opacity: 0;
 }
 
 #intro {
@@ -125,28 +125,27 @@ body {
 }
 
 /* Star Wars logo */
-.container:has(> #logo) {
-	animation: 15s cubic-bezier(0, 0, 0, 1) 9s paused logo;
-}
-
 #logo {
 	align-self: center;
+	animation: 15s cubic-bezier(0, 0, 0, 1) 9s paused logo;
 	filter: blur(0.02em);
 	height: 13em;
+	opacity: 0;
 }
 
 /* Text crawl */
 .container:has(> #text-crawl) {
-	animation: 87s linear 4s paused text-crawl;
 	transform: perspective(14.86em) rotateX(66deg);
 }
 
 #text-crawl {
 	align-self: end;
+	animation: 87s linear 4s paused text-crawl;
 	color: #ebaf0b;
 	filter: drop-shadow(0 0 0.022em) blur(0.005em);
 	mask-image: linear-gradient(transparent 25%, #000000 75%);
 	mask-size: 100% 400%;
+	opacity: 0;
 	width: 14.72em;
 }
 
@@ -191,6 +190,9 @@ p {
 }
 
 @keyframes intro-background {
+	0% {
+		opacity: 1;
+	}
 	100% {
 		opacity: 0;
 	}
