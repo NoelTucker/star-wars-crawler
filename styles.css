@@ -14,7 +14,7 @@
 }
 
 :root{
-	font-size: 3.7vw;
+	font-size: min(3.7vw, 8.88vh);
 }
 
 body{
