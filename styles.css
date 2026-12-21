@@ -14,10 +14,10 @@
 }
 
 body{
-	margin: 0;
-	overflow: hidden;
 	background: url('star-field.jpg') center / cover no-repeat fixed #000000;
 	font-family: 'Trade Gothic', sans-serif;
+	margin: 0;
+	overflow: hidden;
 	pointer-events: none;
 	user-select: none;
 }
@@ -32,11 +32,11 @@ body{
 }
 
 .container{
+	display: flex;
+	height: 100%;
+	justify-content: center;
 	position: fixed;
 	width: 100%;
-	height: 100%;
-	display: flex;
-	justify-content: center;
 }
 
 .bloom{
@@ -49,27 +49,27 @@ body{
 
 /* Start screen */
 .container:first-of-type{
+	animation: 87s linear 9s paused background;
 	background-color: #000000;
 	pointer-events: auto;
 	user-select: auto;
-	animation: 87s linear 9s paused background;
 }
 
 #play{
 	align-self: center;
-	margin: 0.25em;
-	padding: 0.125em;
-	color: #1caeed;
 	background: none;
 	border: 0.05em solid #1caeed;
 	border-radius: 0.25em;
+	color: #1caeed;
+	cursor: pointer;
 	font-family: 'Univers', sans-serif;
 	font-size: 8vw;
 	font-weight: bold;
-	text-transform: uppercase;
 	letter-spacing: 0.16em;
+	margin: 0.25em;
+	padding: 0.125em;
 	text-indent: 0.16em;
-	cursor: pointer;
+	text-transform: uppercase;
 }
 
 #play:hover{
@@ -82,27 +82,27 @@ body{
 
 /* A long time ago . . . */
 #intro{
-	opacity: 0;
-	width: 13.4em;
 	align-self: center;
-	padding-bottom: 0.3em;
+	animation: 6s linear 1s paused intro;
 	color: #1caeed;
 	font-family: 'Franklin Gothic', sans-serif;
-	font-size: 4.7vw;
-	text-align: justify;
+	font-size: 4.2vw;
 	letter-spacing: -0.02em;
-	transform: translate(-0.01em, 0);
 	line-height: 1.32em;
-	animation: 6s linear 1s paused intro;
+	opacity: 0;
+	padding-bottom: 0.3em;
+	text-align: justify;
+	transform: translate(-0.01em, 0);
+	width: 13.4em;
 }
 
 /* Star Wars logo */
 #logo{
-	opacity: 0;
-	height: 120%;
 	align-self: center;
-	color: #ebaf0b;
 	animation: 15s cubic-bezier(0, 0, 0, 1) 9s paused logo;
+	color: #ebaf0b;
+	height: 120%;
+	opacity: 0;
 }
 
 /* Text crawl */
@@ -111,14 +111,14 @@ body{
 }
 
 #text-crawl{
-	opacity: 0;
-	width: 14.72em;
 	align-self: end;
+	animation: 87s linear 4s paused text-crawl;
 	color: #ebaf0b;
 	font-size: 3.7vw;
-	mask-size: 100% 400%;
 	mask-image: linear-gradient(transparent 25%, #000000 75%);
-	animation: 87s linear 4s paused text-crawl;
+	mask-size: 100% 400%;
+	opacity: 0;
+	width: 14.72em;
 }
 
 #episode{
@@ -126,23 +126,23 @@ body{
 }
 
 h1{
-	margin: 0.34em 0;
 	font-family: 'Univers', sans-serif;
 	font-size: 2.43em;
-	text-align: center;
-	text-transform: uppercase;
 	letter-spacing: 0.05em;
+	margin: 0.34em 0;
+	text-align: center;
 	text-indent: 0.05em;
+	text-transform: uppercase;
 }
 
 p{
+	letter-spacing: -0.01em;
+	line-height: 1.2em;
 	margin-bottom: 1.43em;
 	text-align: justify;
 	text-justify: inter-character;
-	word-spacing: 0.22em;
-	letter-spacing: -0.01em;
 	transform: translate(-0.005em, 0);
-	line-height: 1.2em;
+	word-spacing: 0.22em;
 }
 
 /* Keyframes */
@@ -185,17 +185,17 @@ p{
 
 @keyframes text-crawl{
 	0%{
-		opacity: 1;
 		mask-position: bottom;
+		opacity: 1;
 		transform: translate(0, 136%);
 	}
 	85%{
-		opacity: 1;
 		mask-position: bottom;
+		opacity: 1;
 	}
 	100%{
-		opacity: 1;
 		mask-position: top;
+		opacity: 1;
 		transform: translate(0, -38%);
 	}
 }
