@@ -71,6 +71,8 @@ body{
 	padding: 0.125em;
 	text-indent: 0.16em;
 	text-transform: uppercase;
+	transition-duration: 300ms;
+	transition-property: filter;
 }
 
 #play:hover{
