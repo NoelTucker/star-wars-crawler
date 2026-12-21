@@ -20,10 +20,12 @@
 body{
 	background: url('star-field.jpg') center / cover no-repeat fixed #000000;
 	font-family: 'Trade Gothic', sans-serif;
+	height: min(calc(125vw / 3), 100vh);
 	margin: 0;
 	overflow: hidden;
 	pointer-events: none;
 	user-select: none;
+	width: min(100vw, 240vh);
 }
 
 .active{
@@ -105,7 +107,7 @@ body{
 	align-self: center;
 	animation: 15s cubic-bezier(0, 0, 0, 1) 9s paused logo;
 	filter: blur(0.02em);
-	height: 120%;
+	height: 13em;
 	opacity: 0;
 }
 
