@@ -102,14 +102,14 @@ body{
 #logo{
 	align-self: center;
 	animation: 15s cubic-bezier(0, 0, 0, 1) 9s paused logo;
-	filter: blur(0.08em);
+	filter: blur(0.02em);
 	height: 120%;
 	opacity: 0;
 }
 
 /* Text crawl */
 .container:last-of-type{
-	transform: perspective(66em) rotateX(66deg);
+	transform: perspective(14.86em) rotateX(66deg);
 }
 
 #text-crawl{
