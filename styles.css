@@ -87,8 +87,9 @@ body {
 }
 
 /* Start screen */
-.screen:has(> #play) {
+#start-screen {
 	font-size: 1.8em;
+	width: 100%;
 
 	.active & {
 		display: none;
@@ -97,7 +98,6 @@ body {
 
 #play {
 	--play-filter: blur(0.004em);
-	align-self: center;
 	background-color: transparent;
 	border: 0.05em solid #1caeed;
 	border-radius: 0.25em;
