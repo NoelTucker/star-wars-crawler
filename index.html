@@ -7,7 +7,27 @@
 	</head>
 	<body>
 		<div id="start-screen">
-			<button id="play">Play</button>
+			<h1 class="header"><cite>Star Wars</cite> Crawler</h1>
+			<div class="center">Create your own <cite>Star Wars</cite> opening crawl!</div>
+			<form>
+				<div>
+					<label for="intro-field">Intro</label>
+					<input type="text" id="intro-field" name="intro-field" required>
+				</div>
+				<div>
+					<label for="episode-field">Episode</label>
+					<input type="text" id="episode-field" name="episode-field">
+				</div>
+				<div>
+					<label for="title-field">Title</label>
+					<input type="text" id="title-field" name="title-field">
+				</div>
+				<div>
+					<label for="main-text-field">Main text</label>
+					<textarea id="main-text-field" name="main-text-field" rows="4" required></textarea>
+				</div>
+				<input type="submit" id="play" value="Play">
+			</form>
 		</div>
 		<div id="viewbox">
 			<div class="screen">
@@ -18,7 +38,7 @@
 			</div>
 			<div class="screen">
 				<div id="text-crawl">
-					<div id="episode">Episode V</div>
+					<div class="center">Episode V</div>
 					<div class="header">The Empire Strikes Back</div>
 					<p>It is a dark time for the Rebellion. Although the Death Star has been destroyed, Imperial troops have driven the Rebel forces from their hidden base and pursued them across the galaxy.</p>
 					<p>Evading the dreaded Imperial Starfleet, a group of freedom fighters led by Luke Skywalker has established a new secret base on the remote ice world of Hoth.</p>
