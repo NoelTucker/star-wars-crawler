@@ -136,12 +136,12 @@ label {
 	color: #ebaf0b;
 	font-size: 0.72em;
 	margin-block: 0.5rem 1rem;
-	width: 50svw;
+	width: 80svw;
 }
 
 .field,
 #play {
-	background-color: transparent;
+	background-color: #000000;
 	border: 0.3rem solid;
 	border-radius: 1.5rem;
 	display: block;
@@ -163,11 +163,11 @@ label {
 }
 
 #play:hover {
-	filter: brightness(120%);
+	filter: drop-shadow(0 0 0.053em) blur(0.007em) brightness(120%);
 }
 
 #play:active {
-	filter: brightness(80%);
+	filter: drop-shadow(0 0 0.053em) blur(0.007em) brightness(80%);
 }
 
 #intro-field {
