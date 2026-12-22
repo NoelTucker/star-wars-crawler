@@ -31,21 +31,11 @@ body {
 	min-height: 100vh;
 }
 
-.active {
-	#intro,
-	#background,
-	#logo,
-	#text-crawl {
-		animation-play-state: running;
-	}
-}
-
 #viewport {
-	align-self: center;
 	background-color: #000000;
 	font-size: min(3.7vw, 8.88vh);
 	height: min(calc(125vw / 3), 100vh);
-	margin-inline: auto;
+	margin: auto;
 	overflow: hidden;
 	pointer-events: none;
 	position: relative;
@@ -65,6 +55,19 @@ body {
 	width: 100%;
 }
 
+.screen:has(> #text-crawl) {
+	transform: perspective(14.86em) rotateX(66deg);
+}
+
+.active {
+	#intro,
+	#background,
+	#logo,
+	#text-crawl {
+		animation-play-state: running;
+	}
+}
+
 .nowrap {
 	white-space: nowrap;
 }
@@ -79,13 +82,14 @@ body {
 }
 
 #play {
+	--play-filter: blur(0.004em);
 	align-self: center;
 	background-color: transparent;
 	border: 0.05em solid #1caeed;
 	border-radius: 0.25em;
 	color: #1caeed;
 	cursor: pointer;
-	filter: drop-shadow(0 0 0.01em) blur(0.004em);
+	filter: drop-shadow(0 0 0.01em) var(--play-filter);
 	font-family: 'Univers', sans-serif;
 	font-size: 2em;
 	font-weight: bold;
@@ -99,11 +103,11 @@ body {
 }
 
 #play:hover {
-	filter: drop-shadow(0 0 0.03em) blur(0.004em) brightness(120%);
+	filter: drop-shadow(0 0 0.03em) var(--play-filter) brightness(120%);
 }
 
 #play:active {
-	filter: drop-shadow(0 0 0.03em) blur(0.004em) brightness(80%);
+	filter: drop-shadow(0 0 0.03em) var(--play-filter) brightness(80%);
 }
 
 /* A long time ago . . . */
@@ -121,7 +125,7 @@ body {
 	letter-spacing: -0.02em;
 	line-height: 1.32;
 	opacity: 0;
-	padding-bottom: 0.3em;
+	padding-bottom: 0.1em;
 	text-align: justify;
 	transform: translate(-0.01em, 0);
 	width: 13.4em;
@@ -141,7 +145,7 @@ body {
 	opacity: 0;
 }
 
-/* Star Wars logo */
+/* Star Wars */
 #logo {
 	align-self: center;
 	animation-delay: 9s;
@@ -149,20 +153,16 @@ body {
 	animation-name: logo;
 	animation-play-state: paused;
 	animation-timing-function: cubic-bezier(0, 0, 0, 1);
-	filter: blur(0.02em);
+	filter: blur(0.025em);
 	height: 13em;
 	opacity: 0;
 }
 
 /* Text crawl */
-.screen:has(> #text-crawl) {
-	transform: perspective(14.86em) rotateX(66deg);
-}
-
 #text-crawl {
 	align-self: end;
-	animation-delay: 4s;
-	animation-duration: 87s;
+	animation-delay: 9s;
+	animation-duration: 82s;
 	animation-name: text-crawl;
 	animation-play-state: paused;
 	animation-timing-function: linear;
@@ -240,7 +240,7 @@ body {
 	0% {
 		mask-position: bottom;
 		opacity: 1;
-		transform: translate(0, 136%);
+		transform: translate(0, 124%);
 	}
 	85% {
 		mask-position: bottom;
