@@ -31,7 +31,7 @@ body {
 	min-height: 100vh;
 }
 
-#viewport {
+#viewbox {
 	background-color: #000000;
 	font-size: min(3.7vw, 8.88vh);
 	height: min(calc(125vw / 3), 100vh);
@@ -74,7 +74,7 @@ body {
 
 /* Start screen */
 .screen:has(> #play) {
-	font-size: 3.5em;
+	font-size: 1.8em;
 
 	.active & {
 		display: none;
@@ -91,7 +91,7 @@ body {
 	cursor: pointer;
 	filter: drop-shadow(0 0 0.01em) var(--play-filter);
 	font-family: 'Univers', sans-serif;
-	font-size: 2em;
+	font-size: 3.2em;
 	font-weight: bold;
 	letter-spacing: 0.16em;
 	margin: 0.25em;
@@ -137,7 +137,6 @@ body {
 	animation-fill-mode: forwards;
 	animation-name: background;
 	animation-play-state: paused;
-	background-attachment: fixed;
 	background-image: url('star-field.jpg');
 	background-position: center;
 	background-repeat: no-repeat;
