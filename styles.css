@@ -82,6 +82,21 @@ body {
 	}
 }
 
+.header {
+	font-family: 'Univers', sans-serif;
+	font-size: 2.43em;
+	font-weight: bold;
+	letter-spacing: 0.05em;
+	margin-block: 0.34em;
+	text-align: center;
+	text-indent: 0.05em;
+	text-transform: uppercase;
+}
+
+.center {
+	text-align: center;
+}
+
 .nowrap {
 	white-space: nowrap;
 }
@@ -91,7 +106,7 @@ body {
 	font-size: 1.8em;
 	width: 100%;
 
-	.active & {
+	.active > & {
 		display: none;
 	}
 }
@@ -170,21 +185,6 @@ body {
 	mask-size: 100% 400%;
 	opacity: 0;
 	width: 14.72em;
-}
-
-#episode {
-	text-align: center;
-}
-
-.header {
-	font-family: 'Univers', sans-serif;
-	font-size: 2.43em;
-	font-weight: bold;
-	letter-spacing: 0.05em;
-	margin-block: 0.34em;
-	text-align: center;
-	text-indent: 0.05em;
-	text-transform: uppercase;
 }
 
 #text-crawl > p {
