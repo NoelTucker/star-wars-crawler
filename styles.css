@@ -33,6 +33,10 @@ body {
 
 #viewbox {
 	background-color: #000000;
+	background-image: url('star-field.jpg');
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
 	font-size: min(3.7svw, 8.88svh);
 	height: min(calc(125svw / 3), 100svh);
 	margin: auto;
@@ -55,13 +59,21 @@ body {
 	width: 100%;
 }
 
+.screen:has(> #intro) {
+	animation-duration: 9s;
+	animation-name: background;
+	animation-play-state: paused;
+	background-color: #000000;
+	opacity: 0;
+}
+
 .screen:has(> #text-crawl) {
 	transform: perspective(14.86em) rotateX(66deg);
 }
 
 .active {
+	.screen:has(> #intro),
 	#intro,
-	#background,
 	#logo,
 	#text-crawl {
 		animation-play-state: running;
@@ -125,23 +137,9 @@ body {
 	letter-spacing: -0.02em;
 	line-height: 1.32;
 	opacity: 0;
-	padding-bottom: 0.1em;
 	text-align: justify;
 	transform: translate(-0.01em, 0);
 	width: 13.4em;
-}
-
-/* Background */
-#background {
-	animation-delay: 9s;
-	animation-fill-mode: forwards;
-	animation-name: background;
-	animation-play-state: paused;
-	background-image: url('star-field.jpg');
-	background-position: center;
-	background-repeat: no-repeat;
-	background-size: cover;
-	opacity: 0;
 }
 
 /* Star Wars */
@@ -198,6 +196,15 @@ body {
 }
 
 /* Keyframes */
+@keyframes background {
+	0% {
+		opacity: 1;
+	}
+	100% {
+		opacity: 1;
+	}
+}
+
 @keyframes intro {
 	0% {
 		opacity: 0;
@@ -210,15 +217,6 @@ body {
 	}
 	100% {
 		opacity: 0;
-	}
-}
-
-@keyframes background {
-	0% {
-		opacity: 0;
-	}
-	100% {
-		opacity: 1;
 	}
 }
 
