@@ -149,7 +149,7 @@ label {
 
 	&:focus,
 	&:hover {
-		filter: brightness(120%);
+		filter: brightness(150%);
 	}
 }
 
@@ -167,7 +167,7 @@ label {
 	transition-property: filter, text-shadow;
 
 	&:active {
-		filter: brightness(80%);
+		filter: brightness(50%);
 	}
 }
 
@@ -194,12 +194,14 @@ label {
 	animation-play-state: paused;
 	animation-timing-function: linear;
 	color: var(--blue);
+	filter: blur(0.006em);
 	font-family: 'Franklin Gothic', sans-serif;
 	font-size: 1.13em;
 	letter-spacing: -0.02em;
 	line-height: 1.32;
 	opacity: 0;
 	text-align: justify;
+	text-shadow: 0 0 0.08em;
 	transform: translate(-0.01em, 0);
 	width: 13.4em;
 }
@@ -212,8 +214,8 @@ label {
 	animation-name: logo;
 	animation-play-state: paused;
 	animation-timing-function: cubic-bezier(0, 0, 0, 1);
-	font-size: 2em;
-	height: 6.5em;
+	filter: blur(0.01em);
+	height: 13em;
 	opacity: 0;
 }
 
@@ -225,10 +227,12 @@ label {
 	animation-name: text-crawl;
 	animation-play-state: paused;
 	animation-timing-function: linear;
+	filter: blur(0.005em);
 	font-family: 'Trade Gothic', sans-serif;
 	mask-image: linear-gradient(transparent 25%, #000000 75%);
 	mask-size: 100% 400%;
 	opacity: 0;
+	text-shadow: 0 0 0.05em;
 	width: 14.72em;
 }
 
