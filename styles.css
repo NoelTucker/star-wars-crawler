@@ -26,7 +26,7 @@
 
 body {
 	display: flex;
-	font-family: 'Trade Gothic', sans-serif;
+	font-family: 'Franklin Gothic', sans-serif;
 	margin: 0;
 	min-height: 100svh;
 }
@@ -86,10 +86,8 @@ body {
 	font-family: 'Univers', sans-serif;
 	font-size: 2.43em;
 	font-weight: bold;
-	letter-spacing: 0.05em;
 	margin-block: 0.34em;
 	text-align: center;
-	text-indent: 0.05em;
 	text-transform: uppercase;
 }
 
@@ -101,9 +99,18 @@ body {
 	white-space: nowrap;
 }
 
+.bloom {
+	filter: drop-shadow(0 0 0.022em) blur(0.005em);
+}
+
+cite {
+	font-style: normal;
+}
+
 /* Start screen */
 #start-screen {
-	font-size: 1.8em;
+	font-size: 2.5rem;
+	margin: 5rem;
 	width: 100%;
 
 	.active > & {
@@ -111,20 +118,48 @@ body {
 	}
 }
 
+h1.header {
+	letter-spacing: 0.1em;
+	text-indent: 0.1em;
+}
+
+form {
+	margin-top: 2rem;
+}
+
+label {
+	font-size: 0.55em;
+}
+
+.field {
+	color: #ebaf0b;
+	font-size: 0.72em;
+	margin-bottom: 1rem;
+	width: 66svw;
+}
+
+#title-field {
+	text-transform: uppercase;
+}
+
+.field,
 #play {
-	--play-filter: blur(0.004em);
 	background-color: transparent;
-	border: 0.05em solid #1caeed;
-	border-radius: 0.25em;
+	border-radius: 2rem;
+	border-style: solid;
+	border-width: 0.4rem;
+	display: block;
+	padding: 1rem;
+}
+
+#play {
 	color: #1caeed;
 	cursor: pointer;
-	filter: drop-shadow(0 0 0.01em) var(--play-filter);
 	font-family: 'Univers', sans-serif;
 	font-size: 3.2em;
 	font-weight: bold;
 	letter-spacing: 0.16em;
-	margin: 0.25em;
-	padding: 0.125em;
+	margin-top: 2rem;
 	text-indent: 0.16em;
 	text-transform: uppercase;
 	transition-duration: 300ms;
@@ -132,11 +167,11 @@ body {
 }
 
 #play:hover {
-	filter: drop-shadow(0 0 0.03em) var(--play-filter) brightness(120%);
+	filter: brightness(120%);
 }
 
 #play:active {
-	filter: drop-shadow(0 0 0.03em) var(--play-filter) brightness(80%);
+	filter: brightness(80%);
 }
 
 /* A long time ago . . . */
@@ -148,7 +183,6 @@ body {
 	animation-play-state: paused;
 	animation-timing-function: linear;
 	color: #1caeed;
-	filter: drop-shadow(0 0 0.02em) blur(0.008em);
 	font-family: 'Franklin Gothic', sans-serif;
 	font-size: 1.13em;
 	letter-spacing: -0.02em;
@@ -180,11 +214,16 @@ body {
 	animation-name: text-crawl;
 	animation-play-state: paused;
 	animation-timing-function: linear;
-	filter: drop-shadow(0 0 0.022em) blur(0.005em);
+	font-family: 'Trade Gothic', sans-serif;
 	mask-image: linear-gradient(transparent 25%, #000000 75%);
 	mask-size: 100% 400%;
 	opacity: 0;
 	width: 14.72em;
+}
+
+#text-crawl > .header{
+	letter-spacing: 0.05em;
+	text-indent: 0.05em;
 }
 
 #text-crawl > p {
