@@ -20,7 +20,9 @@
 }
 
 :root {
-	color: #ebaf0b;
+	--gold: #ebaf0b;
+	--blue: #1caeed;
+	color: var(--gold);
 	color-scheme: dark;
 }
 
@@ -100,7 +102,11 @@ body {
 }
 
 .bloom {
-	filter: drop-shadow(0 0 0.022em) blur(0.005em);
+	--blur: blur(0.005em);
+	--heavy-shadow: 0 0 0.088em;
+	--light-shadow: 0 0 0.044em;
+	filter: var(--blur);
+	text-shadow: var(--light-shadow);
 }
 
 cite {
@@ -133,7 +139,7 @@ label {
 }
 
 .field {
-	color: #ebaf0b;
+	color: var(--gold);
 	font-size: 0.72em;
 	margin-block: 0.5rem 1rem;
 	width: 66rem;
@@ -142,14 +148,24 @@ label {
 .field,
 #play {
 	background-color: #000000;
-	border: 0.3rem solid;
+	border-color: currentColor;
 	border-radius: 1.5rem;
+	border-style: solid;
+	border-width: 0.3rem;
 	display: block;
+	filter: drop-shadow(var(--light-shadow));
 	padding: 1rem;
+	text-shadow: var(--light-shadow);
+
+	&:focus,
+	&:hover {
+		filter: var(--blur) drop-shadow(var(--heavy-shadow)) brightness(120%);
+		text-shadow: var(--heavy-shadow);
+	}
 }
 
 #play {
-	color: #1caeed;
+	color: var(--blue);
 	cursor: pointer;
 	font-family: 'Univers', sans-serif;
 	font-size: 2em;
@@ -159,20 +175,17 @@ label {
 	text-indent: 0.16em;
 	text-transform: uppercase;
 	transition-duration: 300ms;
-	transition-property: filter;
-}
+	transition-property: filter, text-shadow;
 
-#play:hover {
-	filter: drop-shadow(0 0 0.053em) blur(0.007em) brightness(120%);
-}
-
-#play:active {
-	filter: drop-shadow(0 0 0.053em) blur(0.007em) brightness(80%);
+	&:active {
+		filter: var(--blur) drop-shadow(var(--heavy-shadow)) brightness(80%);
+		text-shadow: var(--heavy-shadow);
+	}
 }
 
 #intro-field {
-	border-color: #ebaf0b;
-	color: #1caeed;
+	border-color: var(--gold);
+	color: var(--blue);
 }
 
 #title-field {
@@ -192,7 +205,7 @@ label {
 	animation-name: intro;
 	animation-play-state: paused;
 	animation-timing-function: linear;
-	color: #1caeed;
+	color: var(--blue);
 	font-family: 'Franklin Gothic', sans-serif;
 	font-size: 1.13em;
 	letter-spacing: -0.02em;
@@ -211,8 +224,8 @@ label {
 	animation-name: logo;
 	animation-play-state: paused;
 	animation-timing-function: cubic-bezier(0, 0, 0, 1);
-	filter: blur(0.015em);
-	height: 13em;
+	font-size: 2em;
+	height: 6.5em;
 	opacity: 0;
 }
 
