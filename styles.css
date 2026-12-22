@@ -101,14 +101,6 @@ body {
 	white-space: nowrap;
 }
 
-.bloom {
-	--blur: blur(0.005em);
-	--heavy-shadow: 0 0 0.088em;
-	--light-shadow: 0 0 0.044em;
-	filter: var(--blur);
-	text-shadow: var(--light-shadow);
-}
-
 cite {
 	font-style: normal;
 }
@@ -153,14 +145,11 @@ label {
 	border-style: solid;
 	border-width: 0.3rem;
 	display: block;
-	filter: drop-shadow(var(--light-shadow));
 	padding: 1rem;
-	text-shadow: var(--light-shadow);
 
 	&:focus,
 	&:hover {
-		filter: var(--blur) drop-shadow(var(--heavy-shadow)) brightness(120%);
-		text-shadow: var(--heavy-shadow);
+		filter: brightness(120%);
 	}
 }
 
@@ -178,8 +167,7 @@ label {
 	transition-property: filter, text-shadow;
 
 	&:active {
-		filter: var(--blur) drop-shadow(var(--heavy-shadow)) brightness(80%);
-		text-shadow: var(--heavy-shadow);
+		filter: brightness(80%);
 	}
 }
 
