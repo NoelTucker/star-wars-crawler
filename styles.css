@@ -72,6 +72,8 @@ body {
 }
 
 .active {
+	background-color: #000000;
+
 	.screen:has(> #intro),
 	#intro,
 	#logo,
