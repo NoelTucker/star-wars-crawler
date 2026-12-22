@@ -211,7 +211,7 @@ label {
 	animation-name: logo;
 	animation-play-state: paused;
 	animation-timing-function: cubic-bezier(0, 0, 0, 1);
-	filter: blur(0.025em);
+	filter: blur(0.015em);
 	height: 13em;
 	opacity: 0;
 }
