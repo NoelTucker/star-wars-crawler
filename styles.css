@@ -129,13 +129,19 @@ form {
 
 label {
 	font-size: 0.55em;
+	margin-left: 1rem;
 }
 
 .field {
 	color: #ebaf0b;
 	font-size: 0.72em;
-	margin-bottom: 1rem;
-	width: 66svw;
+	margin-block: 0.5rem 1rem;
+	width: 50svw;
+}
+
+#intro-field {
+	border-color: #ebaf0b;
+	color: #1caeed;
 }
 
 #title-field {
@@ -145,9 +151,8 @@ label {
 .field,
 #play {
 	background-color: transparent;
-	border-radius: 2rem;
-	border-style: solid;
-	border-width: 0.4rem;
+	border: 0.3rem solid;
+	border-radius: 1.5rem;
 	display: block;
 	padding: 1rem;
 }
@@ -156,7 +161,7 @@ label {
 	color: #1caeed;
 	cursor: pointer;
 	font-family: 'Univers', sans-serif;
-	font-size: 3.2em;
+	font-size: 2em;
 	font-weight: bold;
 	letter-spacing: 0.16em;
 	margin-top: 2rem;
