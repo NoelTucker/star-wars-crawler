@@ -139,15 +139,6 @@ label {
 	width: 50svw;
 }
 
-#intro-field {
-	border-color: #ebaf0b;
-	color: #1caeed;
-}
-
-#title-field {
-	text-transform: uppercase;
-}
-
 .field,
 #play {
 	background-color: transparent;
@@ -177,6 +168,20 @@ label {
 
 #play:active {
 	filter: brightness(80%);
+}
+
+#intro-field {
+	border-color: #ebaf0b;
+	color: #1caeed;
+}
+
+#title-field {
+	text-transform: uppercase;
+}
+
+#main-text-field {
+	font-family: 'Franklin Gothic', sans-serif;
+	text-align: justify;
 }
 
 /* A long time ago . . . */
