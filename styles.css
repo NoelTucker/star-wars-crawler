@@ -28,19 +28,19 @@ body {
 	display: flex;
 	font-family: 'Trade Gothic', sans-serif;
 	margin: 0;
-	min-height: 100vh;
+	min-height: 100svh;
 }
 
 #viewbox {
 	background-color: #000000;
-	font-size: min(3.7vw, 8.88vh);
-	height: min(calc(125vw / 3), 100vh);
+	font-size: min(3.7svw, 8.88svh);
+	height: min(calc(125svw / 3), 100svh);
 	margin: auto;
 	overflow: hidden;
 	pointer-events: none;
 	position: relative;
 	user-select: none;
-	width: min(100vw, 240vh);
+	width: min(100svw, 240svh);
 
 	:not(.active) > & {
 		display: none;
