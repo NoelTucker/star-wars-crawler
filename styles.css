@@ -106,7 +106,7 @@ cite {
 /* Start screen */
 #start-screen {
 	font-size: 2.5rem;
-	margin: 5rem;
+	margin: 6rem 7rem;
 	width: 100%;
 
 	.active > & {
@@ -118,7 +118,7 @@ h1.header {
 	filter: blur(0.003em);
 	font-size: 3em;
 	letter-spacing: 0.1em;
-	margin-block: 1rem;
+	margin-block: 0 1rem;
 	text-indent: 0.1em;
 	text-shadow: 0 0 0.03em;
 }
