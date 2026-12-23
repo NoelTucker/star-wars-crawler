@@ -205,14 +205,14 @@ label {
 	animation-play-state: paused;
 	animation-timing-function: linear;
 	color: var(--blue);
-	filter: blur(0.007em);
+	filter: blur(0.0057em);
 	font-family: 'Franklin Gothic', sans-serif;
-	font-size: 1.13em;
+	font-size: 1.11em;
 	letter-spacing: -0.02em;
 	line-height: 1.32;
 	opacity: 0;
 	text-align: justify;
-	text-shadow: 0 0 0.07em;
+	text-shadow: 0 0 0.057em;
 	transform: translate(-0.01em, 0);
 	width: 13.4em;
 }
