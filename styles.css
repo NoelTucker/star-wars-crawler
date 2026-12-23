@@ -95,6 +95,14 @@ body {
 	text-align: center;
 }
 
+.justify {
+	letter-spacing: -0.01em;
+	text-align: justify;
+	text-justify: inter-character;
+	transform: translate(-0.005em, 0);
+	word-spacing: 0.24em;
+}
+
 .nowrap {
 	white-space: nowrap;
 }
@@ -107,6 +115,8 @@ cite {
 #start-screen {
 	font-size: 2.5rem;
 	margin: 6rem 7rem;
+	transition-duration: 0.2s;
+	transition-property: font-size, margin;
 	width: 100%;
 
 	.active > & {
@@ -119,8 +129,14 @@ h1.header {
 	font-size: 3em;
 	letter-spacing: 0.1em;
 	margin-block: 0 1rem;
-	transform: translate(0.05em, 0);
 	text-shadow: 0 0 0.03em;
+	transform: translate(0.05em, 0);
+}
+
+h1.header,
+#caption {
+	transition-duration: 0.2s;
+	transition-property: font-size;
 }
 
 form {
@@ -137,7 +153,7 @@ label {
 .field {
 	color: var(--gold);
 	filter: drop-shadow(0 0 0.12em var(--gold));
-	font-size: 0.72em;
+	font-size: 0.76em;
 	margin-block: 0.5rem 1rem;
 	text-shadow: 0 0 0.12em;
 	width: 100%;
@@ -157,7 +173,7 @@ label {
 	border-width: 0.3rem;
 	display: block;
 	padding: 1rem;
-	transition-duration: 200ms;
+	transition-duration: 0.2s;
 	transition-property: filter, text-shadow;
 }
 
@@ -195,6 +211,8 @@ label {
 
 #main-text-field {
 	font-family: 'Franklin Gothic', sans-serif;
+	min-height: 9.375em;
+	resize: vertical;
 	text-align: justify;
 }
 
@@ -256,14 +274,9 @@ label {
 	text-indent: 0.05em;
 }
 
-#text-crawl > p {
-	letter-spacing: -0.01em;
+#text-crawl > .justify {
 	line-height: 1.2;
 	margin-bottom: 1.43em;
-	text-align: justify;
-	text-justify: inter-character;
-	transform: translate(-0.005em, 0);
-	word-spacing: 0.24em;
 }
 
 /* Keyframes */
@@ -317,5 +330,35 @@ label {
 		mask-position: top;
 		opacity: 1;
 		transform: translate(0, -38%);
+	}
+}
+
+/* Responsive formatting */
+@media (max-resolution: 1dppx) {
+	@media (max-width: 1280px) {
+		#start-screen {
+			font-size: 2rem;
+		}
+	}
+	@media (max-width: 960px) {
+		#start-screen {
+			margin: 2rem;
+		}
+	}
+	@media (max-width: 640px) {
+		h1.header {
+			font-size: 2.25em;
+		}
+		#caption {
+			font-size: 0.75em;
+		}
+	}
+	@media (max-width: 320px) {
+		h1.header {
+			font-size: 1.65em;
+		}
+		#caption {
+			font-size: 0.55em;
+		}
 	}
 }
