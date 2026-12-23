@@ -134,15 +134,15 @@ label {
 
 .field {
 	color: var(--gold);
-	filter: drop-shadow(0 0 0.04em var(--gold));
+	filter: drop-shadow(0 0 0.12em var(--gold));
 	font-size: 0.72em;
 	margin-block: 0.5rem 1rem;
-	text-shadow: 0 0 0.04em;
+	text-shadow: 0 0 0.12em;
 	width: 66rem;
 
 	&:focus,
 	&:hover {
-		filter: drop-shadow(0 0 0.08em var(--gold)) brightness(140%);
+		filter: drop-shadow(0 0 0.24em var(--gold)) brightness(140%);
 	}
 }
 
