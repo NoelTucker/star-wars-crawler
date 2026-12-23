@@ -20,8 +20,8 @@
 }
 
 :root {
-	--gold: #ebaf0b;
 	--blue: #1caeed;
+	--gold: #ebaf0b;
 	color: var(--gold);
 	color-scheme: dark;
 }
@@ -124,7 +124,9 @@ h1.header {
 }
 
 form {
+	margin-inline: auto;
 	margin-top: 2rem;
+	max-width: 66rem;
 }
 
 label {
@@ -138,10 +140,10 @@ label {
 	font-size: 0.72em;
 	margin-block: 0.5rem 1rem;
 	text-shadow: 0 0 0.12em;
-	width: 66rem;
+	width: 100%;
 
-	&:focus,
-	&:hover {
+	&:hover,
+	&:focus {
 		filter: drop-shadow(0 0 0.24em var(--gold)) brightness(140%);
 	}
 }
@@ -167,18 +169,18 @@ label {
 	font-size: 2em;
 	font-weight: bold;
 	letter-spacing: 0.16em;
+	margin-inline: auto;
 	margin-top: 2rem;
 	text-indent: 0.16em;
 	text-shadow: 0 0 0.06em;
 	text-transform: uppercase;
 
-	&:active {
-		filter: blur(0.006em) drop-shadow(0 0 0.12em) brightness(60%);
-	}
-
-	&:focus,
 	&:hover {
 		filter: blur(0.006em) drop-shadow(0 0 0.12em) brightness(140%);
+	}
+
+	&:active {
+		filter: blur(0.006em) drop-shadow(0 0 0.12em) brightness(60%);
 	}
 }
 
