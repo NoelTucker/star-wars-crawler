@@ -86,9 +86,7 @@ body {
 
 .header {
 	font-family: 'Univers', sans-serif;
-	font-size: 2.43em;
 	font-weight: bold;
-	margin-block: 0.34em;
 	text-align: center;
 	text-transform: uppercase;
 }
@@ -117,8 +115,12 @@ cite {
 }
 
 h1.header {
+	filter: blur(0.003em);
+	font-size: 3em;
 	letter-spacing: 0.1em;
+	margin-block: 1rem;
 	text-indent: 0.1em;
+	text-shadow: 0 0 0.03em;
 }
 
 form {
@@ -132,15 +134,15 @@ label {
 
 .field {
 	color: var(--gold);
-	filter: drop-shadow(0 0 0.2rem var(--gold));
+	filter: drop-shadow(0 0 0.04em var(--gold));
 	font-size: 0.72em;
 	margin-block: 0.5rem 1rem;
-	text-shadow: 0 0 0.2rem;
+	text-shadow: 0 0 0.04em;
 	width: 66rem;
 
 	&:focus,
 	&:hover {
-		filter: drop-shadow(0 0 0.4rem var(--gold)) brightness(140%);
+		filter: drop-shadow(0 0 0.08em var(--gold)) brightness(140%);
 	}
 }
 
@@ -153,30 +155,30 @@ label {
 	border-width: 0.3rem;
 	display: block;
 	padding: 1rem;
+	transition-duration: 200ms;
+	transition-property: filter, text-shadow;
 }
 
 #play {
 	color: var(--blue);
 	cursor: pointer;
-	filter: blur(0.03rem) drop-shadow(0 0 0.3rem);
+	filter: blur(0.006em) drop-shadow(0 0 0.06em);
 	font-family: 'Univers', sans-serif;
 	font-size: 2em;
 	font-weight: bold;
 	letter-spacing: 0.16em;
 	margin-top: 2rem;
 	text-indent: 0.16em;
-	text-shadow: 0 0 0.3rem;
+	text-shadow: 0 0 0.06em;
 	text-transform: uppercase;
-	transition-duration: 250ms;
-	transition-property: filter, text-shadow;
 
 	&:active {
-		filter: blur(0.03rem) drop-shadow(0 0 0.6rem) brightness(60%);
+		filter: blur(0.006em) drop-shadow(0 0 0.12em) brightness(60%);
 	}
 
 	&:focus,
 	&:hover {
-		filter: blur(0.03rem) drop-shadow(0 0 0.6rem) brightness(140%);
+		filter: blur(0.006em) drop-shadow(0 0 0.12em) brightness(140%);
 	}
 }
 
@@ -246,7 +248,9 @@ label {
 }
 
 #text-crawl > .header{
+	font-size: 2.43em;
 	letter-spacing: 0.05em;
+	margin-block: 0.34em;
 	text-indent: 0.05em;
 }
 
