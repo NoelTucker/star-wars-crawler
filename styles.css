@@ -153,6 +153,7 @@ label {
 	border-radius: 1.5rem;
 	border-style: solid;
 	border-width: 0.3rem;
+	display: block;
 	padding: 1rem;
 	transition-duration: 200ms;
 	transition-property: filter, text-shadow;
@@ -166,7 +167,7 @@ label {
 	font-size: 2em;
 	font-weight: bold;
 	letter-spacing: 0.16em;
-	margin-top: 1rem;
+	margin-top: 2rem;
 	text-indent: 0.16em;
 	text-shadow: 0 0 0.06em;
 	text-transform: uppercase;
