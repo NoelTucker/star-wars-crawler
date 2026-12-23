@@ -87,7 +87,6 @@ body {
 .header {
 	font-family: 'Univers', sans-serif;
 	font-weight: bold;
-	text-align: center;
 	text-transform: uppercase;
 }
 
@@ -96,10 +95,8 @@ body {
 }
 
 .justify {
-	letter-spacing: -0.01em;
 	text-align: justify;
 	text-justify: inter-character;
-	transform: translate(-0.005em, 0);
 	word-spacing: 0.24em;
 }
 
@@ -153,7 +150,7 @@ label {
 .field {
 	color: var(--gold);
 	filter: drop-shadow(0 0 0.12em var(--gold));
-	font-size: 0.76em;
+	font-size: 0.72em;
 	margin-block: 0.5rem 1rem;
 	text-shadow: 0 0 0.12em;
 	width: 100%;
@@ -211,9 +208,8 @@ label {
 
 #main-text-field {
 	font-family: 'Franklin Gothic', sans-serif;
-	min-height: 9.375em;
+	min-height: 12.5em;
 	resize: vertical;
-	text-align: justify;
 }
 
 /* A long time ago . . . */
@@ -275,8 +271,10 @@ label {
 }
 
 #text-crawl > .justify {
+	letter-spacing: -0.01em;
 	line-height: 1.2;
 	margin-bottom: 1.43em;
+	transform: translate(-0.005em, 0);
 }
 
 /* Keyframes */
