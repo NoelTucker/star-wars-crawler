@@ -122,16 +122,15 @@ cite {
 }
 
 h1.header {
-	filter: blur(0.003em);
 	font-size: 3em;
 	letter-spacing: 0.1em;
 	margin-block: 0 1rem;
-	text-shadow: 0 0 0.03em;
 	transform: translate(0.05em, 0);
 }
 
 h1.header,
 #tagline {
+	text-shadow: 0 0 0.1em;
 	transition-duration: 0.2s;
 	transition-property: font-size;
 }
