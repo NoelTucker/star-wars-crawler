@@ -130,7 +130,7 @@ h1.header {
 
 h1.header,
 #tagline {
-	text-shadow: 0 0 0.1em;
+	text-shadow: 0 0 0.09em;
 	transition-duration: 0.2s;
 	transition-property: font-size;
 }
@@ -149,6 +149,7 @@ label {
 .field {
 	color: var(--gold);
 	filter: drop-shadow(0 0 0.12em var(--gold));
+	font-family: 'Franklin Gothic', sans-serif;
 	font-size: 0.72em;
 	margin-block: 0.5rem 1rem;
 	text-shadow: 0 0 0.12em;
@@ -176,7 +177,7 @@ label {
 #play {
 	color: var(--blue);
 	cursor: pointer;
-	filter: blur(0.006em) drop-shadow(0 0 0.06em);
+	filter: drop-shadow(0 0 0.07em);
 	font-family: 'Univers', sans-serif;
 	font-size: 2em;
 	font-weight: bold;
@@ -184,15 +185,15 @@ label {
 	margin-inline: auto;
 	margin-top: 2rem;
 	text-indent: 0.16em;
-	text-shadow: 0 0 0.06em;
+	text-shadow: 0 0 0.07em;
 	text-transform: uppercase;
 
 	&:hover {
-		filter: blur(0.006em) drop-shadow(0 0 0.12em) brightness(140%);
+		filter: drop-shadow(0 0 0.14em) brightness(140%);
 	}
 
 	&:active {
-		filter: blur(0.006em) drop-shadow(0 0 0.12em) brightness(60%);
+		filter: drop-shadow(0 0 0.14em) brightness(60%);
 	}
 }
 
@@ -206,7 +207,6 @@ label {
 }
 
 #main-text-field {
-	font-family: 'Franklin Gothic', sans-serif;
 	min-height: 12.5em;
 	resize: vertical;
 }
@@ -253,12 +253,12 @@ label {
 	animation-name: text-crawl;
 	animation-play-state: paused;
 	animation-timing-function: linear;
-	filter: blur(0.005em);
+	filter: blur(0.0052em);
 	font-family: 'Trade Gothic', sans-serif;
 	mask-image: linear-gradient(transparent 25%, #000000 75%);
 	mask-size: 100% 400%;
 	opacity: 0;
-	text-shadow: 0 0 0.05em;
+	text-shadow: 0 0 0.052em;
 	width: 14.72em;
 }
 
