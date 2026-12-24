@@ -330,25 +330,26 @@ label {
 }
 
 /* Responsive formatting */
-@media (max-resolution: 1dppx) {
-	@media (max-width: 1280px) {
-		#start-screen {
-			font-size: 2rem;
-		}
+@media (max-width: 1280px) {
+	#start-screen {
+		font-size: 2rem;
 	}
-	@media (max-width: 960px) {
-		#start-screen {
-			margin: 2rem;
-		}
+}
+
+@media (max-width: 960px) {
+	#start-screen {
+		margin: 2rem;
 	}
-	@media (max-width: 640px) {
-		#top {
-			font-size: 0.75em;
-		}
+}
+
+@media (max-width: 640px) {
+	#top {
+		font-size: 0.75em;
 	}
-	@media (max-width: 320px) {
-		#top {
-			font-size: 0.55em;
-		}
+}
+
+@media (max-width: 320px) {
+	#top {
+		font-size: 0.55em;
 	}
 }
