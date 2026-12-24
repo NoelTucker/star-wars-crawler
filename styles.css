@@ -33,7 +33,9 @@ body {
 	min-height: 100svh;
 }
 
-div {
+div,
+.field,
+#play {
 	transition-duration: 0.2s;
 	transition-property: filter, font-size, margin, text-shadow;
 }
