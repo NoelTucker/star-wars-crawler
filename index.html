@@ -7,24 +7,26 @@
 	</head>
 	<body>
 		<div id="start-screen">
-			<h1 class="header center"><cite>Star Wars</cite> Crawler</h1>
-			<div id="tagline" class="center">Create your own <cite>Star Wars</cite> opening crawl!</div>
+			<div id="top">
+				<h1 class="header center"><cite>Star Wars</cite> Crawler</h1>
+				<div class="center">Create your own <cite>Star Wars</cite> opening crawl!</div>
+			</div>
 			<form>
 				<div>
 					<label for="intro-field">Intro</label>
-					<input type="text" id="intro-field" class="field" name="intro-field" required>
+					<input type="text" class="field" id="intro-field" name="intro-field" required>
 				</div>
 				<div>
 					<label for="episode-field">Episode</label>
-					<input type="text" id="episode-field" class="field" name="episode-field">
+					<input type="text" class="field" id="episode-field" class="field" name="episode-field">
 				</div>
 				<div>
 					<label for="title-field">Title</label>
-					<input type="text" id="title-field" class="field" name="title-field">
+					<input type="text" class="field" id="title-field" class="field" name="title-field">
 				</div>
 				<div>
 					<label for="main-text-field">Main text</label>
-					<textarea id="main-text-field" class="field inter-character-justify" name="main-text-field" rows="10" required></textarea>
+					<textarea class="field inter-character-justify" id="main-text-field" name="main-text-field" rows="10" required></textarea>
 				</div>
 				<input type="submit" id="play" value="Play">
 			</form>
