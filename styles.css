@@ -33,11 +33,32 @@ body {
 	min-height: 100svh;
 }
 
-div,
-.field,
-#play {
-	transition-duration: 0.2s;
-	transition-property: filter, font-size, margin, text-shadow;
+.active {
+	background-color: #000000;
+
+	.screen-card:has(> #intro),
+	#intro,
+	#logo,
+	#text-crawl {
+		animation-play-state: running;
+	}
+}
+
+#start-screen {
+	font-size: 2.5rem;
+	margin: 6rem 7rem;
+	width: 100%;
+
+	div,
+	input,
+	textarea {
+		transition-duration: 0.2s;
+		transition-property: filter, font-size, margin, text-shadow;
+	}
+
+	.active > & {
+		display: none;
+	}
 }
 
 #viewbox {
@@ -60,35 +81,12 @@ div,
 	}
 }
 
-.screen {
+.screen-card {
 	display: flex;
 	height: 100%;
 	justify-content: center;
 	position: absolute;
 	width: 100%;
-}
-
-.screen:has(> #intro) {
-	animation-duration: 9s;
-	animation-name: background;
-	animation-play-state: paused;
-	background-color: #000000;
-	opacity: 0;
-}
-
-.screen:has(> #text-crawl) {
-	transform: perspective(14.86em) rotateX(66deg);
-}
-
-.active {
-	background-color: #000000;
-
-	.screen:has(> #intro),
-	#intro,
-	#logo,
-	#text-crawl {
-		animation-play-state: running;
-	}
 }
 
 .header {
@@ -115,15 +113,9 @@ cite {
 	font-style: normal;
 }
 
-/* Start screen */
-#start-screen {
-	font-size: 2.5rem;
-	margin: 6rem 7rem;
-	width: 100%;
-
-	.active > & {
-		display: none;
-	}
+/* Start screen top */
+#top {
+	text-shadow: 0 0 0.8em;
 }
 
 h1.header {
@@ -133,10 +125,7 @@ h1.header {
 	transform: translate(0.05em, 0);
 }
 
-#top {
-	text-shadow: 0 0 0.8em;
-}
-
+/* Start screen form */
 form {
 	margin-inline: auto;
 	max-width: 66rem;
@@ -145,6 +134,17 @@ form {
 label {
 	font-size: 0.55em;
 	margin-left: 1rem;
+}
+
+input,
+textarea {
+	background-color: #000000;
+	border-color: currentColor;
+	border-radius: 1.5rem;
+	border-style: solid;
+	border-width: 0.3rem;
+	display: block;
+	padding: 1rem;
 }
 
 .field {
@@ -162,15 +162,18 @@ label {
 	}
 }
 
-.field,
-#play {
-	background-color: #000000;
-	border-color: currentColor;
-	border-radius: 1.5rem;
-	border-style: solid;
-	border-width: 0.3rem;
-	display: block;
-	padding: 1rem;
+#intro-field {
+	border-color: var(--gold);
+	color: var(--blue);
+}
+
+#title-field {
+	text-transform: uppercase;
+}
+
+#main-text-field {
+	min-height: 12.5em;
+	resize: vertical;
 }
 
 #play {
@@ -196,21 +199,15 @@ label {
 	}
 }
 
-#intro-field {
-	border-color: var(--gold);
-	color: var(--blue);
-}
-
-#title-field {
-	text-transform: uppercase;
-}
-
-#main-text-field {
-	min-height: 12.5em;
-	resize: vertical;
-}
-
 /* A long time ago . . . */
+.screen-card:has(> #intro) {
+	animation-duration: 9s;
+	animation-name: background;
+	animation-play-state: paused;
+	background-color: #000000;
+	opacity: 0;
+}
+
 #intro {
 	align-self: center;
 	animation-delay: 1s;
@@ -245,6 +242,10 @@ label {
 }
 
 /* Text crawl */
+.screen-card:has(> #text-crawl) {
+	transform: perspective(14.86em) rotateX(66deg);
+}
+
 #text-crawl {
 	align-self: end;
 	animation-delay: 9s;
