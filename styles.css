@@ -149,7 +149,7 @@ textarea {
 
 .field {
 	color: var(--gold);
-	filter: drop-shadow(0 0 0.25rem var(--gold));
+	filter: drop-shadow(0 0 0.2rem var(--gold));
 	font-family: 'Franklin Gothic', sans-serif;
 	font-size: 0.72em;
 	margin-block: 0.5rem 1rem;
@@ -158,7 +158,7 @@ textarea {
 
 	&:hover,
 	&:focus {
-		filter: drop-shadow(0 0 0.5rem var(--gold)) brightness(140%);
+		filter: drop-shadow(0 0 0.4rem var(--gold)) brightness(140%);
 	}
 }
 
@@ -179,7 +179,7 @@ textarea {
 #play {
 	color: var(--blue);
 	cursor: pointer;
-	filter: drop-shadow(0 0 0.25rem);
+	filter: drop-shadow(0 0 0.4rem);
 	font-family: 'Univers', sans-serif;
 	font-size: 2em;
 	font-weight: bold;
@@ -191,11 +191,11 @@ textarea {
 	text-transform: uppercase;
 
 	&:hover {
-		filter: drop-shadow(0 0 0.5rem) brightness(140%);
+		filter: drop-shadow(0 0 0.8rem) brightness(140%);
 	}
 
 	&:active {
-		filter: drop-shadow(0 0 0.5rem) brightness(60%);
+		filter: drop-shadow(0 0 0.8rem) brightness(60%);
 	}
 }
 
